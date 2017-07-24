@@ -1,4 +1,4 @@
-# tsqllint rules 
+tsqllint contains a collection of default rules
 ---
 ### conditional-begin-end
 ### data-compression
